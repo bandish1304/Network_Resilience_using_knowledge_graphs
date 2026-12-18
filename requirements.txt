@@ -1,0 +1,11 @@
+pandas
+geopandas
+shapely>=2.0
+pyproj
+pyogrio
+neo4j>=5.28,<7.0
+streamlit>=1.50,<2
+pydeck>=0.9,<1
+beautifulsoup4>=4.12,<5
+google-genai>=1.0,<2
+pydantic>=2,<3
